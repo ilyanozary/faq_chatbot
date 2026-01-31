@@ -1,0 +1,58 @@
+{
+    "faqs": [
+        {
+            "question": "What services do you offer?",
+            "answer": "We provide comprehensive AI and software development services including custom AI solutions, machine learning model development, natural language processing, and data analysis services.",
+            "category": "Services"
+        },
+        {
+            "question": "How much does your basic AI consultation cost?",
+            "answer": "Our basic AI consultation starts at $150 per hour. We also offer package deals for ongoing projects and retainer agreements. Please contact our sales team for a customized quote based on your specific needs.",
+            "category": "Pricing"
+        },
+        {
+            "question": "What is your typical project timeline?",
+            "question_variations": [
+                "How long does a project usually take?",
+                "What's the average duration for implementation?"
+            ],
+            "answer": "Project timelines vary based on complexity. A typical AI implementation takes between 4-12 weeks from initial consultation to deployment. We'll provide a detailed timeline after assessing your specific requirements.",
+            "category": "Process"
+        },
+        {
+            "question": "Do you offer ongoing support after implementation?",
+            "answer": "Yes, we offer various support packages including monthly maintenance, performance monitoring, and optimization services. Our standard support includes 30 days of post-implementation assistance, with options to extend as needed.",
+            "category": "Support"
+        },
+        {
+            "question": "What industries do you specialize in?",
+            "answer": "We have expertise across multiple industries including healthcare, finance, e-commerce, and manufacturing. Our team tailors solutions to meet specific industry requirements and compliance standards.",
+            "category": "Services"
+        },
+        {
+            "question": "What technologies do you work with?",
+            "answer": "We work with a wide range of technologies including Python, TensorFlow, PyTorch, LangChain, and various cloud platforms (AWS, GCP, Azure). We select the best tools based on your specific project requirements.",
+            "category": "Technical"
+        },
+        {
+            "question": "How do you ensure data security?",
+            "answer": "We implement industry-standard security measures including data encryption, access controls, and regular security audits. We can also work with your existing security protocols and compliance requirements.",
+            "category": "Security"
+        },
+        {
+            "question": "What's your approach to project management?",
+            "answer": "We follow an agile methodology with regular sprints, progress updates, and stakeholder reviews. Our project management approach ensures transparency, flexibility, and timely delivery.",
+            "category": "Process"
+        },
+        {
+            "question": "Can you integrate with our existing systems?",
+            "answer": "Yes, we specialize in seamless integration with existing systems and workflows. Our team will analyze your current infrastructure and design a solution that works with your technology stack.",
+            "category": "Technical"
+        },
+        {
+            "question": "What's your onboarding process?",
+            "answer": "Our onboarding process begins with an initial consultation, followed by a discovery phase where we gather requirements, then we move to solution design, implementation, and finally deployment and training.",
+            "category": "Process"
+        }
+    ]
+}
