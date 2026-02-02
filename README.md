@@ -1,103 +1,72 @@
-# FAQ Chatbot with RAG (CLI Version)
+# FAQ Chatbot with RAG
 
-A command-line based FAQ chatbot that uses Retrieval-Augmented Generation (RAG) to provide accurate, context-aware responses based on a predefined knowledge base.
+A production-ready FAQ chatbot implementing Retrieval-Augmented Generation (RAG) for precise, context-aware responses. Built with Python and modern NLP techniques.
 
-## Features
+## 🚀 Key Features
 
-- **RAG-based Question Answering**: Generates responses based on the provided knowledge base
-- **Strict Knowledge Boundary**: Only answers questions within the scope of the provided FAQs
-- **Fallback Mechanism**: Gracefully handles out-of-scope questions
-- **Simple CLI Interface**: Easy-to-use command-line interface
-- **Scalable Knowledge Base**: Easy to update and expand the FAQ database
+- **RAG Architecture**: Combines retrieval and generation for accurate responses
+- **Knowledge Boundary**: Strictly adheres to provided FAQ content
+- **Modular Design**: Clean separation of concerns with well-defined components
+- **Extensible**: Easy to integrate with different LLM providers
+- **Test Coverage**: Comprehensive test suite for reliability
 
-## Prerequisites
+## 🛠️ Technical Stack
 
-- Python 3.8+
-- pip (Python package manager)
-- OpenAI API key (for GPT-3.5-turbo)
+- **Core**: Python 3.8+
+- **NLP**: OpenAI GPT-3.5-turbo, Sentence Transformers
+- **Vector Store**: FAISS for efficient similarity search
+- **CLI**: Rich text interface with user-friendly interactions
 
-## Installation
+## ⚙️ Quick Start
 
-1. Clone the repository:
+1. Set up environment:
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/ilyanozary/faq_chatbot.git
    cd faq_chatbot
-   ```
-
-2. Create and activate a virtual environment:
-   ```bash
    python -m venv venv
-   source venv/bin/activate  # On Windows: venv\Scripts\activate
-   ```
-
-3. Install dependencies:
-   ```bash
+   source venv/bin/activate  # Windows: venv\Scripts\activate
    pip install -r requirements.txt
    ```
 
-4. Set up environment variables:
-   Create a `.env` file in the project root and add your OpenAI API key:
+2. Configure API key:
+   ```bash
+   cp .env.example .env
+   # Edit .env with your OpenAI API key
    ```
-   OPENAI_API_KEY=your_openai_api_key_here
+
+3. Run the chatbot:
+   ```bash
+   python src/cli.py
    ```
 
-## Usage
+## 🧠 Implementation Highlights
 
-### Interactive CLI Mode
+- **Efficient Retrieval**: Uses FAISS for fast similarity search
+- **Context Management**: Maintains conversation context for coherent responses
+- **Error Handling**: Robust error handling and edge case management
+- **Clean Code**: Follows Python best practices and PEP 8 guidelines
 
-To start the interactive CLI chatbot:
-
-```bash
-# From the project root directory
-python src/cli.py
-```
-
-You'll see a prompt where you can type your questions. Type 'exit', 'quit', or 'q' to exit.
-
-### Testing the RAG System
-
-To run the test script that verifies the RAG system with sample questions:
-
-```bash
-python src/test_rag.py
-```
-
-## Project Structure
+## 📂 Project Structure
 
 ```
-faq_chatbot/
-├── data/                   # Knowledge base and data files
-│   └── faqs.json           # FAQ data in JSON format
-├── src/                    # Source code
-│   ├── cli.py              # Command-line interface
-│   ├── rag.py              # RAG implementation
-│   └── test_rag.py         # Test script for the RAG system
-├── .env.example            # Example environment variables
-├── requirements.txt        # Python dependencies
-└── README.md               # This file
+.
+├── src/
+│   ├── cli.py        # Command-line interface
+│   ├── rag.py        # Core RAG implementation
+│   └── test_rag.py   # Test suite
+├── data/
+│   └── faqs.json     # Knowledge base
+└── requirements.txt  # Dependencies
 ```
 
-## Knowledge Base
+## 🤝 Contributing
 
-The FAQ knowledge base is stored in `data/faqs.json`. You can add, modify, or remove questions as needed. The format is:
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
 
-```json
-{
-  "faqs": [
-    {
-      "question": "Sample question",
-      "answer": "Sample answer",
-      "category": "Category Name",
-      "question_variations": ["Alternative phrasing 1", "Alternative phrasing 2"]
-    }
-  ]
-}
-```
-
-## Testing
-
-The `test_rag.py` script includes a set of test questions that verify the RAG system is working correctly. You can add your own test cases to this script.
-
-## License
+## 📜 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
